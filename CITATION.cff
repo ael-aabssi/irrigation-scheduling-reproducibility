@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version of the software used for your analysis."
+title: "Irrigation timing under a fixed water budget in a simulated Moroccan clementine orchard"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: El-Aabssi
+    given-names: Anass
+    affiliation: "EMIT Laboratory, Hassan First University, Settat, Morocco"
+  - family-names: Assir
+    given-names: Abdelhadi
+    affiliation: "EMIT Laboratory, Hassan First University, Settat, Morocco"
+keywords:
+  - irrigation scheduling
+  - soil water balance
+  - model predictive control
+  - reinforcement learning
+  - citrus
